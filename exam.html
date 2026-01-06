@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Assessment</title>
+</head>
+<body>
+  <h2>Assessment in Progress</h2>
+  <p>Timer Started...</p>
+
+  <script>
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) {
+        alert("Tab switched! Assessment auto-submitted.");
+        window.location.href = "index.html";
+      }
+    });
+  </script>
+</body>
+</html>
